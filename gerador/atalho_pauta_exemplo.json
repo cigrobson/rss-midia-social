@@ -1,0 +1,20 @@
+[
+{"slug":"02-resumir","k":"Para quem lê muito","h":"Resumir documentos longos com IA em <em>3 passos</em>","sub":"Sem perder o que importa.",
+ "tools":[["NotebookLM","responde só com base nos seus arquivos"],["Claude","resumos estruturados por seção"],["ChatGPT","perguntas sobre PDF e planilha"]],
+ "steps":[["Carregue o arquivo","PDF, Word ou link direto na ferramenta."],["Defina a estrutura","Peça <b>objetivo, pontos principais, prazos e obrigações</b>."],["Confira no original","Cheque as citações antes de decidir qualquer coisa."]]},
+{"slug":"03-escrever","k":"E-mails, ofícios, relatórios","h":"Escrever melhor com IA em <em>3 passos</em>","sub":"E continuar dono do texto.",
+ "tools":[["Claude","textos longos e formais"],["ChatGPT","rascunhos rápidos e versões"],["Copilot","dentro do Word e do Outlook"]],
+ "steps":[["Dê o contexto","Informe <b>destinatário, objetivo e tom</b>."],["Entregue os dados","Cole datas, números e referências para a IA não adivinhar."],["Revise linha a linha","A responsabilidade é de quem assina."]]},
+{"slug":"04-atas","k":"Reuniões","h":"Transcrever reuniões e gerar atas com IA","sub":"Em 3 passos.",
+ "tools":[["tl;dv","grava Meet, Teams e Zoom e resume decisões"],["Fireflies.ai","transcreve em português e busca trechos"],["Whisper","transcreve áudio no seu computador"]],
+ "steps":[["Avise o grupo","Todos devem saber que a reunião será <b>gravada e transcrita</b>."],["Conecte ou envie","Ligue a ferramenta à agenda ou envie o áudio."],["Revise o crítico","Nomes, siglas e números são os erros mais comuns."]]},
+{"slug":"05-apresentacoes","k":"Apresentações","h":"Do texto aos slides com IA em <em>3 passos</em>","sub":"Menos tempo formatando.",
+ "tools":[["Gamma","transforma texto em apresentação"],["Canva","modelos visuais com recursos de IA"],["Napkin","converte parágrafos em diagramas"]],
+ "steps":[["Roteiro em tópicos","<b>Uma ideia por slide.</b>"],["Gere e escolha","Crie a primeira versão e defina o estilo visual."],["Troque o genérico","Coloque seus dados e corte texto em cada slide."]]},
+{"slug":"06-traduzir","k":"Tradução","h":"Traduzir documentos sem perder a formatação","sub":"3 passos com IA.",
+ "tools":[["DeepL","Word, PowerPoint e PDF com layout original"],["Claude","ajusta tom e termos técnicos"],["Gemini","traduções rápidas e comparação"]],
+ "steps":[["Envie o arquivo inteiro","Trechos soltos perdem o contexto."],["Diga a área","<b>Jurídica, médica ou técnica</b>, e os termos que não se traduzem."],["Revisão humana","Documento oficial: peça a um falante do idioma."]]},
+{"slug":"07-pesquisar","k":"Pesquisa","h":"Pesquisar com IA e <em>fontes citadas</em>","sub":"Em 3 passos.",
+ "tools":[["Perplexity","links numerados para cada afirmação"],["Gemini","Deep Research com relatórios longos"],["ChatGPT","resposta e fontes na mesma conversa"]],
+ "steps":[["Pergunta específica","Inclua <b>período e local</b>: \"no Brasil, desde 2024\"."],["Abra as fontes","Confirme se elas dizem o que a resposta afirma."],["Compare em tabela","Peça uma tabela ao avaliar alternativas."]]}
+]
