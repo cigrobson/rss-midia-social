@@ -2,7 +2,7 @@
 
 Tema escolhido do banco semanal (item 1.1), com números reconfirmados na nota da OCDE sobre o Brasil e na Agência Brasil (06/10/2025). O artigo de 26/11 na Zeitschrift für Bildungsforschung (perfis de uso, 62.795 professores) não abriu; nenhum número dele foi usado.
 Combinação visual: carrossel noite-ambar · layout número · retrato 1080x1350 · ilustração painéis. Vídeo: paleta petróleo-coral.
-Revisado com humanizer: sim.
+Revisado com humanizer: sim (revisão formal separada feita em 29/11 após pedido de RSS; antes e depois no fim deste arquivo).
 
 ## Instagram 10h · carrossel (carrossel/00 a 06.png) · isAiGenerated false
 No Brasil, 56% dos professores dos anos finais do ensino fundamental dizem usar inteligência artificial no trabalho. Na média da OCDE, são 36%. O uso mais citado é gerar planos de aula ou atividades (77%). Entre os professores que não usam, 60% dizem que a escola não tem infraestrutura para isso, contra 37% na média da OCDE. Os dados são autodeclarados e foram coletados pelo Inep em junho e julho de 2024.
@@ -48,11 +48,11 @@ Os dados são da TALIS 2024, pesquisa da OCDE aplicada no Brasil pelo Inep em ju
 
 Entre os brasileiros que usam, 77% geram planos de aula ou atividades, 64% ajustam a dificuldade dos materiais e 36% usam a ferramenta para avaliar ou corrigir trabalhos.
 
-Entre os que não usam, 60% dizem que a escola não tem infraestrutura para isso, contra 37% na média da OCDE. A falta de conhecimento aparece em 64% das respostas no Brasil e em 75% na OCDE. E 39% dos professores brasileiros relatam alta necessidade de formação em IA.
+Entre os que não usam, 60% dizem que a escola não tem infraestrutura para isso, contra 37% na média da OCDE. A falta de conhecimento aparece em 64% das respostas no Brasil e em 75% na OCDE. Entre os professores brasileiros, 39% relatam alta necessidade de formação em IA.
 
 Ressalva: as respostas são autodeclaradas, foram coletadas em 2024 e medem se o professor usa IA, sem avaliar a qualidade do uso nem o efeito na aprendizagem.
 
-Para redes de ensino e escolas, os números apontam três frentes:
+O que redes de ensino e escolas podem fazer a partir desses números:
 1. Verificar conexão, equipamentos e contas institucionais.
 2. Formar professores a partir das tarefas que eles já fazem com IA, como planos de aula.
 3. Definir regras para avaliação e dados de alunos, de acordo com a LGPD.
@@ -85,3 +85,38 @@ Para quem coordena uma rede de ensino, uma escola ou a formação de equipes, os
 
 Na quarta-feira, o canal de Robson Santos da Silva publica um Atalho IA com três passos para planejar uma aula com inteligência artificial. Os guias de ferramentas por tarefa estão no LIA, em lia ponto digitalinteligencia ponto com. As fontes estão na descrição do vídeo.
 
+
+## Revisão humanizer (revisão formal separada, 29/11/2026)
+
+Processo: marcar padrões (seções da skill), reescrever, conferir fatos, nova busca por §1, §2, §6, §8 e §19. Nenhum fato, número, data, fonte ou hashtag foi alterado. Travessões no texto final: 0.
+
+### Legenda do Instagram
+- Padrões encontrados: §6 possível tríade em "gestão, educação e pesquisa" (são as três áreas reais do perfil; mantida). Nenhum outro.
+- Antes = Depois (sem alteração).
+
+### Lâminas do carrossel
+- Padrões encontrados: §19 negrito decorativo em "Definir regras" (lâmina 6). §6 nas listas de 3 itens das lâminas 3 e 6: são três dados e três medidas distintas; mantidas.
+- Antes (lâmina 6, item 3): "3. <b>Definir regras</b> para avaliação e dados de alunos."
+- Depois: "3. Definir regras para avaliação e dados de alunos." (carrossel renderizado de novo)
+
+### Título e descrição do YouTube
+- Padrões encontrados: §25 fraco em "O vídeo mostra..." (descrição de vídeo; mantido). §6 nos três assuntos do vídeo (reais; mantidos).
+- Antes = Depois (sem alteração).
+
+### Post do LinkedIn
+- Padrões encontrados: §2/§7 frase iniciada por "E" para dar ênfase; §17 "os números apontam três frentes" atribui aos dados uma recomendação que é do autor.
+- Antes: "E 39% dos professores brasileiros relatam alta necessidade de formação em IA."
+- Depois: "Entre os professores brasileiros, 39% relatam alta necessidade de formação em IA."
+- Antes: "Para redes de ensino e escolas, os números apontam três frentes:"
+- Depois: "O que redes de ensino e escolas podem fazer a partir desses números:"
+- §6 na pergunta "conexão, equipamento ou formação": três opções reais; mantida.
+
+### Roteiro narrado (vídeo do YouTube)
+- Padrões encontrados: §2 frase curta que só anuncia ("Esses dados têm limites."); §17 "os números apontam três frentes de trabalho"; §7 aberturas repetidas "A primeira é / A segunda é / A terceira é" (mantidas: na narração ajudam a acompanhar a lista).
+- Antes: "Esses dados têm limites. As respostas são autodeclaradas, foram coletadas em dois mil e vinte e quatro e medem se o professor usa IA, sem avaliar a qualidade desse uso ou o efeito na aprendizagem dos alunos."
+- Depois (proposto): "As respostas são autodeclaradas, foram coletadas em dois mil e vinte e quatro e medem se o professor usa IA, sem avaliar a qualidade desse uso ou o efeito na aprendizagem dos alunos."
+- Antes: "Para quem coordena uma rede de ensino, uma escola ou a formação de equipes, os números apontam três frentes de trabalho."
+- Depois (proposto): "Para quem coordena uma rede de ensino, uma escola ou a formação de equipes, há três frentes de trabalho a partir desses números."
+- Situação: NÃO aplicado ao vídeo. Aplicar exige gerar a voz de novo (cerca de 3.190 créditos ElevenLabs); aguarda decisão de RSS.
+
+Total: 4 padrões corrigidos nos textos publicados (1 nas lâminas, 2 no LinkedIn) e 2 propostos no roteiro.

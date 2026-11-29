@@ -4,11 +4,11 @@ Os dados são da TALIS 2024, pesquisa da OCDE aplicada no Brasil pelo Inep em ju
 
 Entre os brasileiros que usam, 77% geram planos de aula ou atividades, 64% ajustam a dificuldade dos materiais e 36% usam a ferramenta para avaliar ou corrigir trabalhos.
 
-Entre os que não usam, 60% dizem que a escola não tem infraestrutura para isso, contra 37% na média da OCDE. A falta de conhecimento aparece em 64% das respostas no Brasil e em 75% na OCDE. E 39% dos professores brasileiros relatam alta necessidade de formação em IA.
+Entre os que não usam, 60% dizem que a escola não tem infraestrutura para isso, contra 37% na média da OCDE. A falta de conhecimento aparece em 64% das respostas no Brasil e em 75% na OCDE. Entre os professores brasileiros, 39% relatam alta necessidade de formação em IA.
 
 Ressalva: as respostas são autodeclaradas, foram coletadas em 2024 e medem se o professor usa IA, sem avaliar a qualidade do uso nem o efeito na aprendizagem.
 
-Para redes de ensino e escolas, os números apontam três frentes:
+O que redes de ensino e escolas podem fazer a partir desses números:
 1. Verificar conexão, equipamentos e contas institucionais.
 2. Formar professores a partir das tarefas que eles já fazem com IA, como planos de aula.
 3. Definir regras para avaliação e dados de alunos, de acordo com a LGPD.
