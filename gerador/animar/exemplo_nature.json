@@ -1,0 +1,28 @@
+{
+  "pilar": "dado",
+  "fonte_curta": "Nature · jan. 2026",
+  "cenas": [
+    {"tipo": "barras", "inicio": "Cientistas", "titulo": "Pesquisadores que usam IA, comparados aos que não usam",
+     "base_rotulo": "sem IA", "alvo_rotulo": "com IA",
+     "itens": [
+       {"valor": 3, "sufixo": "×", "rotulo": "mais artigos", "quando": "três"},
+       {"valor": 4.9, "exibir": "≈5×", "rotulo": "mais citações", "quando": "cinco"}
+     ]},
+    {"tipo": "contador", "inicio": "O dado vem", "selo": "Hao et al. · Nature · janeiro de 2026",
+     "valor": 41.3, "casas": 1, "sufixo": " milhões", "legenda": "artigos científicos, de 1980 a 2025",
+     "quando": "quarenta", "pontos": 413,
+     "chips": ["biologia", "medicina", "química", "física", "geologia", "ciência dos materiais"], "chips_quando": "seis"},
+    {"tipo": "frase", "inicio": "O mesmo estudo", "sobretitulo": "O mesmo estudo", "texto": "mostra o<br>outro lado"},
+    {"tipo": "circulo", "inicio": "Os trabalhos", "valor": -5, "legenda": "no conjunto de temas estudados",
+     "rotulo_fora": "sem IA", "rotulo_dentro": "com IA", "nota": "Padrão em mais de 70% de 200+ subáreas", "quando": "cinco por"},
+    {"tipo": "rede", "inicio": "têm vinte", "valor": -22, "legenda": "de interação entre pesquisadores", "quando": "vinte"},
+    {"tipo": "pictograma", "inicio": "e as equipes", "titulo": "Pesquisadores em início de carreira, por equipe",
+     "a": {"rotulo": "Sem IA", "valor": 2.89}, "b": {"rotulo": "Com IA", "valor": 1.99}, "selo": "−31%", "quando": "terço"},
+    {"tipo": "checklist", "inicio": "Fabio", "titulo": "O que conta na avaliação da pesquisa",
+     "itens": ["Número de artigos", "Citações"], "destaque": "Originalidade do tema",
+     "nota": "Proposta de <b>Fabio Cozman</b>, diretor do C4AI-USP, à Revista Pesquisa FAPESP", "quando": "valorizar"},
+    {"tipo": "cta", "inicio": "Siga", "sobretitulo": "Toda semana, um dado sobre IA aplicada",
+     "perfil": "@robsonss_digital", "nome": "Robson Santos da Silva, PhD",
+     "fontes": ["Fontes: Hao et al., Nature (jan. 2026)", "Revista Pesquisa FAPESP (1º jul. 2026)"]}
+  ]
+}

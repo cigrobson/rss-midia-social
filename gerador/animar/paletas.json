@@ -1,0 +1,10 @@
+{
+  "_nota": "Identidade fixa de RSS. Fundo e texto iguais em todas as peças; só o destaque muda por pilar. Contraste do destaque sobre o fundo >= 4,5:1.",
+  "base": {"fundo": "#F6F5F1", "tinta": "#13233A", "apagado": "#626A75", "suave": "#D5D3CC"},
+  "pilares": {
+    "dado":         {"rotulo": "Dado da semana",       "destaque": "#C23B22"},
+    "organizacoes": {"rotulo": "IA nas organizações",  "destaque": "#1F5F7A"},
+    "tendencias":   {"rotulo": "Tendências",           "destaque": "#2F6B4F"},
+    "atalho":       {"rotulo": "Atalho IA",            "destaque": "#94600F"}
+  }
+}
