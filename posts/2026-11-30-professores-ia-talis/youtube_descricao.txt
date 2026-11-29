@@ -1,17 +1,16 @@
-No Brasil, 56% dos professores dos anos finais do ensino fundamental dizem usar inteligência artificial no trabalho, contra 36% na média da OCDE. O vídeo mostra a comparação com outros países, para que os professores usam IA e por que quem não usa cita falta de infraestrutura (60% no Brasil, 37% na OCDE). Os dados são da TALIS 2024, autodeclarados e coletados em 2024.
+No Brasil, 56% dos professores dos anos finais do ensino fundamental dizem usar inteligência artificial no trabalho, contra 36% na média da OCDE. Entre os professores que não usam IA, 60% no Brasil dizem que a escola não tem infraestrutura, contra 37% na OCDE. Os dados são da TALIS 2024, autodeclarados e coletados em 2024. O vídeo também compara o Brasil com outros países e mostra os usos mais citados.
 
 Capítulos
 0:00 Brasil 56% × OCDE 36%
 0:12 O que é a TALIS 2024
-0:33 Comparação entre países
+0:34 Comparação entre países
 0:48 Para que os professores usam IA
-1:05 Usos ligados à avaliação
-1:24 Quem não usa: conhecimento e habilidades
-1:40 Quem não usa: infraestrutura
-1:53 Necessidade de formação
-2:03 Limites dos dados
-2:17 Três frentes para redes e escolas
-2:50 Próximo vídeo e LIA
+1:04 Usos ligados à avaliação
+1:23 Quem não usa: conhecimento e habilidades
+1:37 Quem não usa: infraestrutura
+1:50 Necessidade de formação e limites dos dados
+2:10 Três frentes para redes e escolas
+2:41 Próximo vídeo e LIA
 
 Fontes
 OCDE, Results from TALIS 2024: nota sobre o Brasil (06/10/2025): https://www.oecd.org/en/publications/results-from-talis-2024-country-notes_e127f9e2-en/brazil_1e93d3b5-en.html
