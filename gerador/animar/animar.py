@@ -109,7 +109,9 @@ def main():
     from playwright.sync_api import sync_playwright
     saida = pathlib.Path(a.saida).resolve()
     with sync_playwright() as p:
-        b = p.chromium.launch(executable_path=os.environ.get("CHROME", "/usr/bin/google-chrome"), args=["--allow-file-access-from-files"])
+        chrome = os.environ.get("CHROME", "/usr/bin/google-chrome")
+        kw = {"executable_path": chrome} if os.path.exists(chrome) else {}  # sem Chrome do sistema: usa o Chromium do Playwright
+        b = p.chromium.launch(args=["--allow-file-access-from-files"], **kw)
         pg = b.new_page(viewport={"width": W, "height": H})
         pg.goto((AQUI / "motor.html").as_uri())
         pg.evaluate("window.ready")
