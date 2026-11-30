@@ -1,0 +1,8 @@
+{"categoria":"IA e pesquisa","fonte_curta":"arXiv, maio de 2026 (pré-publicação)","capa_numero":"146.932",
+"capa_titulo":"146.932 referências que não existem.",
+"laminas":[
+["O estudo","Uma auditoria conferiu <b>111 milhões</b> de referências em <b>2,5 milhões</b> de artigos do arXiv, bioRxiv, SSRN e PubMed Central. A estimativa conservadora é de <b>146.932</b> citações inexistentes só em 2025."],
+["Por que acontece","O modelo de linguagem gera o texto mais provável, e uma referência inventada também parece provável. Título plausível e revista existente <b>não garantem</b> que o artigo exista."],
+["Como checar em 1 minuto","1. Copie o título exato no Google Acadêmico.<br>2. Se houver DOI, abra em doi.org.<br>3. <b>Abra o artigo</b> e confirme se ele diz o que a IA afirmou."],
+["Ressalva","O estudo é uma <b>pré-publicação</b>, ainda sem revisão por pares. O número é uma estimativa feita por comparação com o período anterior aos modelos de linguagem."],
+["Fonte","<b>LLM hallucinations in the wild: Large-scale evidence from non-existent citations</b>, arXiv, maio de 2026.<br><br>Siga @robsonss_digital para dados e práticas de IA na pesquisa, na gestão e na educação."]]}
