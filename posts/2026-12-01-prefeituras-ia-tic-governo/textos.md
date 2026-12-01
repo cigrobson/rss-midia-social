@@ -69,6 +69,10 @@ Roteiro narrado: roteiro_video.txt
 Combinação visual: vídeo em paleta papel-verde-cobre (fundo claro, Inter Display); Reel em azul-noite e âmbar; Short na paleta petróleo-coral do vídeo de segunda.
 Voz: Caio (dkEWjOjfTCMYc8zRNyju), eleven_multilingual_v2, 1 geração cada (vídeo 4.096 créditos; Reel 830 créditos). Transcrição por palavra usada para a troca de telas; 0,5 s de silêncio antes da voz.
 
+## Verificação e rascunhos
+Início dos áudios conferido por transcrição (verificacao_inicio5s_*.mp3): vídeo e Reel começam com "27% das prefeituras brasileiras usaram inteligência artificial nos 12 meses" (primeira palavra em 0,66 s).
+Rascunhos no Metricool (draft, autoPublish false), 01/12: Instagram Reel 10h (id 448642382, uuid 1407895511409443915); YouTube Short 12h (id 448642398, uuid -8199581114051637469); YouTube vídeo 16h (id 448642435, uuid -1685329757773280537).
+
 ## Revisão humanizer
 
 Habilidade anthropic-skills:humanizer carregada e aplicada como etapa separada, antes de voz, imagens e Metricool. Sem travessões no texto final; nenhum fato novo além dos indicados como correção a partir da fonte.
