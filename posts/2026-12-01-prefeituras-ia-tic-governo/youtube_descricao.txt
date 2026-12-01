@@ -1,0 +1,24 @@
+Segundo a TIC Governo 2025, do Cetic.br, 27% das prefeituras brasileiras usaram inteligência artificial nos 12 meses anteriores à pesquisa, e 31% têm iniciativas de IA generativa em processos internos. Na mesma pesquisa, 14% das prefeituras oferecem curso ou treinamento sobre essas ferramentas e 10% têm guia ou diretrizes de uso. Os dados foram coletados por telefone entre julho de 2025 e abril de 2026; o vídeo traz os números por porte de município, por poder e na esfera estadual, as barreiras citadas e um centro de pesquisa da USP que desenvolve IA para a análise de normas em São Paulo.
+
+Capítulos
+0:00 27% das prefeituras usaram IA
+0:15 TIC Governo 2025: a pesquisa
+0:41 Uso de IA por porte do município
+0:54 Uso de IA por poder
+1:06 Aplicações de IA mais comuns
+1:26 IA generativa nas prefeituras
+1:37 Formação e diretrizes de uso
+2:04 Barreiras citadas pelas prefeituras
+2:25 Limites dos dados
+2:35 Exemplo em São Paulo: Centro de IA e Gestão Pública
+3:04 Três medidas para começar
+3:34 Próximo vídeo e LIA
+
+Fontes
+Cetic.br/NIC.br, "IA está presente em seis de cada dez órgãos públicos federais e estaduais e chega a 94% no Judiciário, aponta TIC Governo" (23/07/2026): https://cetic.br/pt/noticia/ia-esta-presente-em-seis-de-cada-dez-orgaos-publicos-federais-e-estaduais-e-chega-a-94-no-judiciario-aponta-tic-governo/
+Jornal da USP, "Novo centro com apoio da USP vai usar IA para ajudar a gestão pública paulista na análise de leis e decretos" (24/06/2026): https://jornal.usp.br/campus-ribeirao-preto/novo-centro-com-apoio-da-usp-vai-usar-ia-para-ajudar-a-gestao-publica-paulista-na-analise-de-leis-e-decretos/
+LIA, ferramentas de IA por tarefa: https://lia.digitalinteligencia.com
+
+Narração com voz sintética (ElevenLabs). Trilha original.
+LinkedIn: https://www.linkedin.com/in/cigrobson
+Instagram: https://www.instagram.com/robsonss_digital
