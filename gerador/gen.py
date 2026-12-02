@@ -15,6 +15,7 @@ TEMAS = [
 LAYOUTS = ["classico", "numero", "faixa"]
 FORMATOS = {"quadrado": (1080, 1080), "retrato": (1080, 1350)}
 MOTIVOS = ["paineis", "rede", "documento"]
+ASSINATURA = "Robson Santos da Silva, Dr."  # assinatura oficial; altere só aqui
 
 def svg(motivo, t):
     c, a = t["fg"], t["ac"]
@@ -84,7 +85,7 @@ def slide_html(post, t, layout, i, n, titulo, texto):
     return top + body
 
 def foot(post):
-    return f'<div class="foot"><span>Robson Santos da Silva, PhD</span><span>Fonte: {post["fonte_curta"]}</span></div>'
+    return f'<div class="foot"><span>{ASSINATURA}</span><span>Fonte: {post["fonte_curta"]}</span></div>'
 
 def escolher(data=None):
     d = (data or datetime.date.today()).toordinal()

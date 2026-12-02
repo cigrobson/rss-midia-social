@@ -54,7 +54,7 @@ Campos gerais: `pilar` (`dado`, `organizacoes`, `tendencias`, `atalho`; define a
 | `checklist` | Critérios, o que muda | `titulo`, `itens[]`, `destaque`, `nota`, `quando` |
 | `passos` | Atalho IA: passo 1, 2, 3 | `titulo`, `itens[{texto, quando}]` |
 | `linha` | Série no tempo | `destaque`, `legenda`, `serie[[rotulo_x, valor, rotulo_opcional]]`, `casas`, `quando` |
-| `cta` | Tela final | `sobretitulo`, `perfil`, `nome`, `fontes[]` |
+| `cta` | Tela final | `sobretitulo`, `perfil`, `nome` (assinatura oficial: "Robson Santos da Silva, Dr."), `fontes[]` |
 
 A escala dos gráficos tem de ser honesta: um corte de 5% aparece pequeno. Não exagere para impressionar.
 

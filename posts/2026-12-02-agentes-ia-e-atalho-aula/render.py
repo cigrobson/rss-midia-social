@@ -20,7 +20,7 @@ def base(kicker, fonte):
     im = Image.new("RGB", (W, H), P["bg"]); d = ImageDraw.Draw(im)
     d.ellipse([W - 520, -380, W + 380, 420], fill="#251A3F")
     d.text((M, 70), kicker, font=font("sb", 30), fill=P["acc"])
-    nm = "ATALHO IA · Robson Santos da Silva, PhD"; fn = font("m", 28)
+    nm = "ATALHO IA · Robson Santos da Silva, Dr."; fn = font("m", 28)
     d.text((W - M - d.textlength(nm, font=fn), 72), nm, font=fn, fill=P["mut"])
     if fonte:
         d.line([(M, H - 120), (W - M, H - 120)], fill=P["line"], width=2)

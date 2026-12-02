@@ -34,7 +34,7 @@ def base(W, H, P, kicker, fonte):
     m = int(W * 0.0625)
     if kicker:
         d.text((m, int(H * 0.06)), kicker, font=font("sb", int(W * 0.0145)), fill=P["acc"])
-        nm = "Robson Santos da Silva, PhD"; fn = font("m", int(W * 0.0145))
+        nm = "Robson Santos da Silva, Dr."; fn = font("m", int(W * 0.0145))
         d.text((W - m - d.textlength(nm, font=fn), int(H * 0.06)), nm, font=fn, fill=P["mut"])
     if fonte:
         fy = H - int(H * 0.1)
