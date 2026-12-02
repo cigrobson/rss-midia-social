@@ -167,3 +167,15 @@ Título: 77% dos professores que usam IA geram planos de aula: 3 passos
 Descrição: Entre os professores brasileiros que usam inteligência artificial no trabalho, 77% dizem gerar com ela planos de aula ou atividades (TALIS 2024, OCDE; coleta pelo Inep em junho e julho de 2024). O vídeo mostra as ferramentas indicadas pelo guia do LIA para essa tarefa (Gemini, Claude e ChatGPT), três passos para planejar uma aula e o cuidado com dados pessoais de estudantes previsto na LGPD.
 
 **Total de padrões corrigidos: 13** (carrossel 2, legenda 2, LinkedIn 2, roteiro 4, telas 1, YouTube 2), além de 3 correções de exatidão.
+
+## Peças finais
+
+- Instagram 10h · carrossel (carrossel/00.png a 07.png, 1080x1080, 8 lâminas) · legenda em legenda_instagram.txt · isAiGenerated false (sem voz de IA). Sugestão: repostar nos Stories.
+- YouTube 12h · vídeo normal (video_atalho_planejar_aula.mp4, 2:32, 1920x1080, 8 telas) · thumbnail.png (1280x720) · título e descrição em youtube_descricao.txt · categoria EDUCATION · isAiGeneratedContent true.
+- LinkedIn · linkedin/carrossel_agentes_ia_dynatrace.pdf + linkedin/texto_linkedin.txt (590 caracteres). Não agendado.
+- Combinação visual: carrossel branco-azul · layout faixa · quadrado · ilustração rede. Vídeo: paleta ameixa-menta (fundo roxo-escuro, menta e rosa), diferente de petróleo-coral (30/11) e papel-verde-cobre (01/12).
+- Voz: Caio (dkEWjOjfTCMYc8zRNyju), eleven_multilingual_v2, 1 geração (2.594 créditos; transcrições 28 créditos). Trilha original gerador/trilha_atalho.wav, volume 0,14. 0,5 s de silêncio antes da voz; telas trocam em 0,0 / 27,4 / 47,7 / 68,7 / 82,8 / 98,5 / 113,7 / 131,6 s.
+
+## Verificação e rascunhos
+- Início do áudio conferido por transcrição de verificacao_inicio5s_video.mp3: "77% dos professores brasileiros que usam inteligência artificial no trabalho dizem" (primeira palavra em 0,8 s do vídeo).
+- Metricool (draft=true, autoPublish=false): Instagram id 450275360 (02/12 10:00); YouTube id 450275373 (02/12 12:00).
