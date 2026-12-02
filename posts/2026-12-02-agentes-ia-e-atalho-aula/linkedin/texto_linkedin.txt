@@ -1,0 +1,4 @@
+87% de 1.202 líderes de tecnologia de grandes empresas em 12 países dizem usar agentes de IA para operar a TI, e 27% acompanham como esses agentes decidem (Dynatrace, coleta em agosto de 2026). As respostas são declaradas e a pesquisa foi encomendada por uma fornecedora de monitoramento; o resumo não traz recorte do Brasil. O PDF reúne os números e três medidas de governança. Na sua organização, quem revisa as decisões tomadas por agentes de IA?
+O carrossel também está em @robsonss_digital.
+Fonte: Dynatrace, State of Observability 2026.
+#inteligenciaartificial #governancadeia #gestao

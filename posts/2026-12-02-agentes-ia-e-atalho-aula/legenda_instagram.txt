@@ -1,0 +1,10 @@
+87% dos 1.202 líderes de tecnologia ouvidos pela Dynatrace em agosto de 2026 dizem usar agentes de IA para monitorar sistemas e operar a TI. Só 27% acompanham como esses agentes decidem e agem, embora 43% considerem isso importante.
+
+Os mesmos líderes dizem que pessoas conferem em média 66% das decisões tomadas com apoio de IA, e 81% relatam alta nos gastos com computação por causa dela. A pesquisa online cobriu grandes empresas de 12 países e foi encomendada por uma fornecedora de monitoramento; o resumo público não traz recorte do Brasil.
+
+As lâminas trazem os números e três medidas de governança para quem já usa agentes.
+
+Siga @robsonss_digital para dados recentes e aplicações de IA em gestão, educação e setor público, com fonte. Análises mais longas no LinkedIn: linkedin.com/in/cigrobson
+
+Fonte: Dynatrace, State of Observability 2026 (resumo de 10/11/2026).
+#inteligenciaartificial #agentesdeia #governancadeia #gestao #tecnologia

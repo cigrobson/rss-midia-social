@@ -1,0 +1,23 @@
+Entre os professores brasileiros que usam inteligência artificial no trabalho, 77% dizem gerar com ela planos de aula ou atividades (TALIS 2024, OCDE; coleta pelo Inep em junho e julho de 2024). O vídeo mostra as ferramentas indicadas pelo guia do LIA para essa tarefa (Gemini, Claude e ChatGPT), três passos para planejar uma aula e o cuidado com dados pessoais de estudantes previsto na LGPD.
+
+Capítulos
+0:00 A tarefa: 77% usam IA para planos de aula
+0:27 Gemini for Education
+0:47 Claude e ChatGPT
+1:08 Passo 1: dê o contexto
+1:22 Passo 2: peça a estrutura
+1:38 Passo 3: revise antes de usar
+1:53 Cuidado com dados de estudantes
+2:11 Mais atalhos no LIA
+
+Fontes
+OCDE, Results from TALIS 2024, nota sobre o Brasil (06/10/2025): https://www.oecd.org/en/publications/results-from-talis-2024-country-notes_e127f9e2-en/brazil_1e93d3b5-en.html
+Google for Education, Gemini for Education: https://edu.google.com/intl/ALL_br/ai/gemini-for-education/
+OpenAI, ChatGPT para professores (19/11/2025): https://openai.com/pt-BR/index/chatgpt-for-teachers/
+Central de Ajuda da OpenAI, ChatGPT para professores: https://help.openai.com/pt-br/articles/12844995-chatgpt-para-professores
+Lei 13.709/2018 (LGPD), art. 14: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
+LIA, ferramentas de IA por tarefa: https://lia.digitalinteligencia.com
+
+Narração com voz sintética (ElevenLabs). Trilha original.
+LinkedIn: https://www.linkedin.com/in/cigrobson
+Instagram: https://www.instagram.com/robsonss_digital

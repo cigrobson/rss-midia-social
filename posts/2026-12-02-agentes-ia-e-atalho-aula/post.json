@@ -1,0 +1,10 @@
+{"categoria":"IA nas organizações","fonte_curta":"Dynatrace, coleta ago/2026","capa_numero":"87% × 27%",
+"capa_titulo":"87% dos líderes de TI usam agentes de IA; 27% acompanham como eles decidem",
+"laminas":[
+["A pesquisa","A Dynatrace, empresa de software de monitoramento, fez uma pesquisa online com <b>1.202 líderes de tecnologia</b> de grandes empresas em 12 países, em agosto de 2026. O resumo saiu em 10 de novembro."],
+["Agentes já operam a TI","<b>87%</b> dizem usar agentes de IA em observabilidade (monitoramento de sistemas) e operações de TI. Hoje, 12% dizem operar de forma totalmente autônoma, e 44% querem chegar a isso em cinco anos."],
+["Pouca visibilidade das decisões","43% consideram importante ver como os agentes decidem e agem, e <b>27%</b> já tratam disso. Medir o efeito dos agentes no negócio: 39% acham importante e 24% fazem."],
+["Revisão humana","Segundo os líderes, pessoas conferem em média <b>66%</b> das decisões tomadas com apoio de IA. O resumo da pesquisa não informa como essa conferência é feita."],
+["O custo também sobe","<b>81%</b> relatam alta nos gastos com computação e infraestrutura por causa da IA, e 77% dizem precisar de visibilidade sobre como esse custo se divide."],
+["Limites dos dados","São respostas declaradas por líderes de grandes empresas, numa pesquisa encomendada por uma fornecedora de monitoramento. O resumo público não traz recorte do Brasil nem margem de erro."],
+["Três medidas para começar","1. Registrar o que cada agente decidiu e com quais dados.<br>2. Definir, por nível de risco, que decisões passam por uma pessoa.<br>3. Medir custo e resultado de cada agente antes de ampliar o uso."]]}
